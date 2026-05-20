@@ -1,12 +1,103 @@
-﻿<Window x:Class="Martin_Casino.MainWindow"
+﻿<Window x:Class="PremiumCasino.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:Martin_Casino"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="Prémium Casino" Height="560" Width="500"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Background="#F3F6FB">
 
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        
+        <TextBlock Text="Prémium Casino"
+                   FontSize="30"
+                   FontWeight="Bold"
+                   Foreground="#23324A"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,16"/>
+
+       
+        <Border Grid.Row="1"
+                Background="White"
+                BorderBrush="#D9E2F0"
+                BorderThickness="2"
+                CornerRadius="16"
+                Padding="16">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" HorizontalAlignment="Center">
+                    <TextBlock x:Name="Reel1Top" FontSize="48" Text="🍒" Margin="0,6" HorizontalAlignment="Center"/>
+                    <Border BorderBrush="#5B7CFA" BorderThickness="3" CornerRadius="12" Padding="8">
+                        <TextBlock x:Name="Reel1Middle" FontSize="48" Text="🍋" HorizontalAlignment="Center"/>
+                    </Border>
+                    <TextBlock x:Name="Reel1Bottom" FontSize="48" Text="🍇" Margin="0,6" HorizontalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" HorizontalAlignment="Center">
+                    <TextBlock x:Name="Reel2Top" FontSize="48" Text="🍉" Margin="0,6" HorizontalAlignment="Center"/>
+                    <Border BorderBrush="#5B7CFA" BorderThickness="3" CornerRadius="12" Padding="8">
+                        <TextBlock x:Name="Reel2Middle" FontSize="48" Text="🍒" HorizontalAlignment="Center"/>
+                    </Border>
+                    <TextBlock x:Name="Reel2Bottom" FontSize="48" Text="🍋" Margin="0,6" HorizontalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2" HorizontalAlignment="Center">
+                    <TextBlock x:Name="Reel3Top" FontSize="48" Text="🍇" Margin="0,6" HorizontalAlignment="Center"/>
+                    <Border BorderBrush="#5B7CFA" BorderThickness="3" CornerRadius="12" Padding="8">
+                        <TextBlock x:Name="Reel3Middle" FontSize="48" Text="🍉" HorizontalAlignment="Center"/>
+                    </Border>
+                    <TextBlock x:Name="Reel3Bottom" FontSize="48" Text="🍒" Margin="0,6" HorizontalAlignment="Center"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        
+        <TextBlock Grid.Row="2"
+                   x:Name="BalanceText"
+                   Text="Egyenleg: 100 kredit"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   Foreground="#1A8A58"
+                   HorizontalAlignment="Center"
+                   Margin="0,18,0,8"/>
+
+        
+        <TextBlock Grid.Row="3"
+                   x:Name="ResultText"
+                   Text="Nyomd meg a Pörgetés gombot!"
+                   FontSize="18"
+                   FontWeight="SemiBold"
+                   Foreground="#4C5B73"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,12"/>
+
+        
+        
+        <Button Grid.Row="4"
+                x:Name="SpinButton"
+                Content="Pörgetés"
+                Width="150"
+                Height="46"
+                FontSize="20"
+                FontWeight="Bold"
+                Background="#5B7CFA"
+                Foreground="White"
+                BorderThickness="0"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Top"
+                Click="Spin_Click"/>
     </Grid>
 </Window>
