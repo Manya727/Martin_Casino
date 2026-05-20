@@ -9,15 +9,12 @@ namespace PremiumCasino
     {
         private Random rng = new Random();
 
-        // állítható szimbólumszám bevezetése
    
         private const int SYMBOL_COUNT = 4;
 
-        //  képek helyett emoji szimbólumok használata
         private string[] allSymbols = { "🍒", "🍋", "🍇", "🍉", "🍎", "🥝", "🍓", "🍍" };
         private string[] activeSymbols;
 
-        //  egyenleg és pörgetési költség kezelése
         private int balance = 100;
         private int spinCost = 10;
 
@@ -108,7 +105,7 @@ namespace PremiumCasino
             }
         }
 
-        // nyerés és vesztés ellenőrzésének hozzáadása
+      
         private void CheckWin()
         {
             if (final1 == final2 && final2 == final3)
